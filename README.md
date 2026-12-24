@@ -30,9 +30,15 @@ education: B.E. Computer Science · New Horizon College of Engineering, Bengalur
 
 ## 🔨 What I'm working on
 
-- 📬 **LLM email-automation platform** for an asset-management client: a two-stage intent classifier sorts incoming investor mail, answers procedure questions from a knowledge base, and fetches documents (tax letters, GST invoices, account statements, distributor/RM mappings) through a growing set of report APIs.
-- 🧩 **Go B2B service** that turns enterprise CRM tickets into auto-generated customer emails, with statement annexures, PII masking and date-range propagation.
-- 📊 **Daily ops analytics** for the bot: close rates, intent-bucket breakdowns and trend reports that go to the business team every morning.
+<p><sub><i>~2,250 commits since Oct 2026 across 7 private company repos.</i></sub></p>
+
+- 📬 **Multi-tenant LLM email automation for asset managers**: a two-stage classifier with a per-client capability taxonomy sorts investor mail, answers procedure questions from a knowledge base, and fetches documents (tax letters, GST invoices, commission payouts, account statements, RM mappings) through report APIs. I onboarded a **second wealth manager** onto the same pipeline with its own catalogue-driven routing and prompts.
+- 🔀 **Multi-intent handling**: one email that asks for several things is split into lanes, each answered or handed to an agent on its own (live in production since Oct 2026).
+- 🧩 **Go B2B services** that turn enterprise CRM tickets into customer emails, with statement and commission annexures, PII masking (PAN, folio), base64-redacted logging and agent fallback when a lookup fails.
+- 🧪 **LLM-as-judge regression suite**: 260+ real investor-email cases replayed against every release, with a rulebook kept in step with each production change.
+- 🌐 **Web chatbot login flow**: PAN + OTP authentication mid-conversation so reports can be served to signed-in users.
+- 🕷️ **Scheme-document scrapers** for 15+ fund-house websites on Cloud Run (Selenium), hardened against redesigns and bot blocks.
+- 📊 **Daily ops analytics** from BigQuery and GCS logs: close rates, intent-bucket breakdowns and LLM-assisted sweeps of unresolved mail, sent to the business team every morning.
 - 🔭 **Shared observability library** (logging with automatic traceback capture, trace-ID propagation, request-ID middleware) rolled out across **12+ Go & Python services**.
 - 🤖 **Test-failure triage pipeline**: pipeline traces + an LLM → root-cause category, auto-filed tickets and Slack alerts.
 - 🔐 Led an org-wide **supply-chain hardening** effort, pinning dependencies to exact versions across **14+ repositories**.
@@ -51,7 +57,7 @@ education: B.E. Computer Science · New Horizon College of Engineering, Bengalur
 <summary><b>Details</b></summary>
 <br/>
 
-**TIFIN:** LLM email automation, Go B2B services, the shared observability library and the supply-chain initiative above.
+**TIFIN:** multi-tenant LLM email automation, multi-intent handling, Go B2B services, the LLM-as-judge regression suite, document scrapers, daily analytics, the shared observability library and the supply-chain initiative above.
 
 **MyFi by TIFIN:** built an automated **LLM evaluation framework** for the production assistant, added telemetry and request-ID middleware across 8+ services, and contributed to a multi-AMC **RAG** knowledge base.
 
@@ -72,7 +78,11 @@ education: B.E. Computer Science · New Horizon College of Engineering, Bengalur
   <img src="https://img.shields.io/badge/LLM_Evaluation-24283b?style=for-the-badge&logo=openai&logoColor=70a5fd" alt="LLM Evaluation" />
   <img src="https://img.shields.io/badge/OpenTelemetry-24283b?style=for-the-badge&logo=opentelemetry&logoColor=bf91f3" alt="OpenTelemetry" />
   <img src="https://img.shields.io/badge/Distributed_Tracing-24283b?style=for-the-badge&logo=grafana&logoColor=38bdae" alt="Distributed Tracing" />
-  <img src="https://img.shields.io/badge/Whisper-24283b?style=for-the-badge&logo=openai&logoColor=70a5fd" alt="Whisper" />
+  <img src="https://img.shields.io/badge/LLM_as_Judge-24283b?style=for-the-badge&logo=anthropic&logoColor=70a5fd" alt="LLM as Judge" />
+  <img src="https://img.shields.io/badge/BigQuery-24283b?style=for-the-badge&logo=googlebigquery&logoColor=38bdae" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/Cloud_Run-24283b?style=for-the-badge&logo=googlecloud&logoColor=bf91f3" alt="Cloud Run" />
+  <img src="https://img.shields.io/badge/Selenium-24283b?style=for-the-badge&logo=selenium&logoColor=70a5fd" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Whisper-24283b?style=for-the-badge&logo=openai&logoColor=38bdae" alt="Whisper" />
 </p>
 
 <div align="center"><img src="https://raw.githubusercontent.com/rohitraj1609/rohitraj1609/main/assets/divider.svg" width="100%" alt="" /></div>
