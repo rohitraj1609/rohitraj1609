@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24">
+  <defs><linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#c6ff00"/><stop offset=".5" stop-color="#ff2fd6"/><stop offset="1" stop-color="#8b5cff"/></linearGradient></defs>
+  <style>.s{stroke-dasharray:14 10;animation:d 1.6s linear infinite}@keyframes d{to{stroke-dashoffset:-48}}</style>
+  <path class="s" d="M0 12 Q 22.5 0 45 12 T 90 12 T 135 12 T 180 12 T 225 12 T 270 12 T 315 12 T 360 12 T 405 12 T 450 12 T 495 12 T 540 12 T 585 12 T 630 12 T 675 12 T 720 12 T 765 12 T 810 12 T 855 12 T 900 12" fill="none" stroke="url(#n)" stroke-width="4" stroke-linecap="round"/>
+</svg>
