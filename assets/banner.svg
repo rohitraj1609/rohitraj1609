@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c6ff00"><animate attributeName="stop-color" values="#c6ff00;#ff2fd6;#8b5cff;#c6ff00" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="50%" stop-color="#ff2fd6"><animate attributeName="stop-color" values="#ff2fd6;#8b5cff;#c6ff00;#ff2fd6" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#8b5cff"><animate attributeName="stop-color" values="#8b5cff;#c6ff00;#ff2fd6;#8b5cff" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <symbol id="spark" viewBox="-10 -10 20 20"><path d="M0-10C1-2 2-1 10 0C2 1 1 2 0 10C-1 2-2 1-10 0C-2-1-1-2 0-10Z"/></symbol>
+    <style>
+      .name{font:900 104px 'Arial Black','Helvetica Neue',Arial,sans-serif;letter-spacing:-4px}
+      .g1{fill:#00f0ff;opacity:.7;animation:g1 3s infinite steps(1)}
+      .g2{fill:#ff2fd6;opacity:.7;animation:g2 3s infinite steps(1)}
+      @keyframes g1{0%,86%,100%{transform:translate(0,0)}88%{transform:translate(-6px,2px)}91%{transform:translate(5px,-3px)}94%{transform:translate(-3px,0)}}
+      @keyframes g2{0%,86%,100%{transform:translate(0,0)}88%{transform:translate(6px,-2px)}91%{transform:translate(-5px,3px)}94%{transform:translate(3px,1px)}}
+      .sub{font:600 19px 'SF Mono',Menlo,Consolas,monospace;fill:#d4d4d8}
+      .tag{font:800 15px 'Helvetica Neue',Arial,sans-serif}
+      .tw{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .d2{animation-delay:.8s}.d3{animation-delay:1.6s}
+      @keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.1)}}
+      .bob{animation:bob 3s ease-in-out infinite}
+      .b2{animation-delay:1s}.b3{animation-delay:2s}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="900" height="280" rx="24" fill="#09090b"/>
+  <rect width="900" height="280" rx="24" fill="url(#grid)"/>
+  <rect x="1.5" y="1.5" width="897" height="277" rx="23" fill="none" stroke="url(#neon)" stroke-width="3"/>
+
+  <use href="#spark" class="tw" x="600" y="40" width="22" height="22" fill="#c6ff00"/>
+  <g transform="translate(640 34)"><rect width="220" height="32" rx="16" fill="#18181b" stroke="#3f3f46"/><circle cx="20" cy="16" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="34" y="21" style="font:600 13px 'SF Mono',Menlo,monospace" fill="#e4e4e7">online · open to collabs</text></g>
+  <use href="#spark" class="tw d2" x="60" y="200" width="16" height="16" fill="#ff2fd6"/>
+  <use href="#spark" class="tw d3" x="842" y="210" width="14" height="14" fill="#8b5cff"/>
+  <use href="#spark" class="tw d2" x="700" y="120" width="12" height="12" fill="#00f0ff"/>
+
+  <text x="56" y="70" class="sub" fill="#a1a1aa">hi, i'm 👋</text>
+  <g class="name">
+    <text x="50" y="160" class="g1">rohit raj</text>
+    <text x="50" y="160" class="g2">rohit raj</text>
+    <text x="50" y="160" fill="url(#neon)">rohit raj</text>
+  </g>
+  <text x="56" y="200" class="sub">automation software dev @ tifin · blr<tspan class="cur" fill="#c6ff00">_</tspan></text>
+
+  <g class="bob"><g transform="translate(56 222) rotate(-3)"><rect width="168" height="34" rx="17" fill="#c6ff00"/><text x="84" y="22" text-anchor="middle" class="tag" fill="#09090b">ships to prod 🚀</text></g></g>
+  <g class="bob b2"><g transform="translate(240 224) rotate(2)"><rect width="160" height="34" rx="17" fill="#ff2fd6"/><text x="80" y="22" text-anchor="middle" class="tag" fill="#09090b">llm whisperer 🧠</text></g></g>
+  <g class="bob b3"><g transform="translate(416 222) rotate(-2)"><rect width="150" height="34" rx="17" fill="#8b5cff"/><text x="75" y="22" text-anchor="middle" class="tag" fill="#ffffff">go + python 🐹</text></g></g>
+  <g class="bob"><g transform="translate(582 224) rotate(3)"><rect width="150" height="34" rx="17" fill="none" stroke="#00f0ff" stroke-width="2"/><text x="75" y="22" text-anchor="middle" class="tag" fill="#00f0ff">ieee published 📄</text></g></g>
+</svg>
